@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form Validation | Experiment 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2> Contact Us</h2>
+    <form id="contactForm" onsubmit="return validateForm()">
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your name">
+
+      <label for="email">Email:</label>
+      <input type="text" id="email" placeholder="Enter your email">
+
+      <label for="phone">Phone:</label>
+      <input type="text" id="phone" placeholder="Enter 10-digit phone number">
+
+      <label for="message">Message:</label>
+      <textarea id="message" rows="4" placeholder="Type your message..."></textarea>
+
+      <button type="submit">Submit</button>
+
+      <!-- Error Message Display -->
+      <p id="errorMsg"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

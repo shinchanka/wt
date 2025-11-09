@@ -1,0 +1,31 @@
+/* Experiment 5 - Responsive Web Page Styling */
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1500&q=80')
+              center/cover no-repeat;
+  height: 100vh;
+}
+
+/* Section Titles */
+h2 {
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+/* Card Hover Effect */
+.card:hover {
+  transform: translateY(-6px);
+  transition: 0.3s;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}

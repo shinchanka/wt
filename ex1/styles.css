@@ -1,0 +1,50 @@
+/* styles.css - external stylesheet */
+
+/* Body / base */
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  line-height: 1.5;
+  color: #222;
+}
+
+/* Hero styling */
+.hero {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* Make hero image responsive and centered on small screens */
+@media (max-width: 767px) {
+  .hero { text-align: center; }
+  .hero-image img { max-width: 90%; margin: 0 auto; }
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(180deg, #fff, #fbfbfb);
+}
+
+/* Nav link hover */
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Utility: small subtle shadow for images */
+.img-fluid.rounded {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* Make topbar text dark for readability on gradient */
+.topbar .nav-link, .topbar .text-dark { color: #1f1f1f !important; }
+
+/* Mobile friendly spacing */
+@media (max-width: 575px) {
+  .topbar { padding-left: 1rem; padding-right: 1rem; }
+}
